@@ -1,0 +1,16 @@
+{
+  "name": "zhenin-keperawatan-suite",
+  "version": "2.10.2",
+  "private": true,
+  "description": "Zhenin - Generator dokumen keperawatan",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js",
+    "lint": "node --check server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
